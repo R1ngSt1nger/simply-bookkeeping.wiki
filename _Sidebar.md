@@ -1,6 +1,6 @@
-* [[Home]]
+* [[About]]
 * [[Getting Started]]
   * [[Installation]]
   * [[Configuration]]
 * [[Advanced Usage]]
-  * [[API Reference]]
+  * [[xx]]
