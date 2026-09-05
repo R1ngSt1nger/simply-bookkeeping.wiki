@@ -6,6 +6,9 @@ To address the elephant in the room... yes, this is a "vibe coded" app. I saw pe
 
 ## Features
 * Income / expense overview dashboard with graphs
-* Customer quotes
+* Quotes
+  * Convert quote to income record on customer acceptance
+  * Email quote directly to customer
 * Income records
-** df
+  * Create income records to track sales
+  * Convert income record to invoice (then email invoice directly to customer)
