@@ -1,4 +1,3 @@
-* [[About]]
 * [[Getting Started]]
   * [[Installation]]
   * [[Configuration]]
