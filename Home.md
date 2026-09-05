@@ -1,1 +1,0 @@
-## Simply Bookkeeping's Documentation
