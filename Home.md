@@ -5,8 +5,8 @@ Simply Bookkeeping is a solution to simplified bookkeeping for small businesses 
 This is a "vibe coded" app. I saw people with zero coding experience make decent apps with AI prompts, so thought I'd give it a try myself, and I'm pretty happy with the outcome of Simply Bookkeeping. Whilst I can generally interpret lines of code, I'm pretty average at creating my own, so I did use Claude to code this app. In saying that, I have no interest in making money from this... I've applied an MIT licence to this, so do whatever the heck you want to it. Use it, alter it, abuse it, whatever you like. If you feel you might be able to make a dollar out of this, then go nuts.
 
 ## Features
-** * Income / expense overview dashboard with graphs
-* Quotes
+* Income / expense overview dashboard with graphs
+* **Quotes
   * Email quote directly to customer
   * Quote reference number automatically generated
   * Convert quote to income record on customer acceptance
