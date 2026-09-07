@@ -5,37 +5,37 @@ Simply Bookkeeping is a solution to simplified bookkeeping for small businesses 
 This is a "vibe coded" app. I saw people with zero coding experience make decent apps with AI prompts, so thought I'd give it a try myself, and I'm pretty happy with the outcome of Simply Bookkeeping. Whilst I can generally interpret lines of code, I'm pretty average at creating my own, so I did use Claude to code this app. In saying that, I have no interest in making money from this... I've applied an MIT licence to this, so do whatever the heck you want to it. Use it, alter it, abuse it, whatever you like. If you feel you might be able to make a dollar out of this, then go nuts.
 
 ## Features
-* Income / expense overview dashboard with graphs
-* **Quotes
+* **Income / expense overview dashboard with graphs**
+* **Quotes**
   * Email quote directly to customer
   * Quote reference number automatically generated
   * Convert quote to income record on customer acceptance
 
-* Income records
+* **Income records**
   * Create income records to track sales
   * Track payments received from customers by date and payment type
   * Convert income record to invoice
 
-* Invoices
+* **Invoices**
   * Email invoice directly to customer
   * Invoice reference number automatically generated
 
-* Expenses
+* **Expenses**
   * Create expense records
   * Attach supporting evidence (PDF/JPG/PNG, etc)
 
-* Contacts
+* **Contacts**
   * Create customer and supplier contacts which can then be chosen to populate quotes, invoices and expenses
   * Display all income/expense/quote records that pertain to that customer/supplier
 
-* Categories
+* **Categories**
   * Create income/expense categories (similar to 'chart of accounts' in accounting software)
   * View invoices/expenses pertaining to each category
 
-* Profit and Loss Report
+* **Profit and Loss Report**
   * Can view P&L by financial year, previous financial years or a custom date
   * Exportable to PDF
 
-* Upload invoices to bills/expenses
-  * Attach documents/pictures to expenses incurred
+* **Uploads**
+  * Attach invoices (documents/pictures) to any expenses incurred for supporting evidence of the business expense
   * Upload invoice to holding area, then assign to an expense, this has basic OCR to automatically find the supplier (if a contact record exists), along with the line item of each expense and amounts due
