@@ -7,8 +7,35 @@ To address the elephant in the room... yes, this is a "vibe coded" app. I saw pe
 ## Features
 * Income / expense overview dashboard with graphs
 * Quotes
-  * Convert quote to income record on customer acceptance
   * Email quote directly to customer
+  * Quote reference number automatically generated
+  * Convert quote to income record on customer acceptance
+
 * Income records
   * Create income records to track sales
-  * Convert income record to invoice (then email invoice directly to customer)
+  * Track payments received from customers by date and payment type
+  * Convert income record to invoice
+
+* Invoices
+  * Email invoice directly to customer
+  * Invoice reference number automatically generated
+
+* Expenses
+  * Create expense records
+  * Attach supporting evidence (PDF/JPG/PNG, etc)
+
+* Contacts
+  * Create customer and supplier contacts which can then be chosen to populate quotes, invoices and expenses
+  * Display all income/expense/quote records that pertain to that customer/supplier
+
+* Categories
+  * Create income/expense categories (similar to 'chart of accounts' in accounting software)
+  * View invoices/expenses pertaining to each category
+
+* Profit and Loss Report
+  * Can view P&L by financial year, previous financial years or a custom date
+  * Exportable to PDF
+
+* Upload invoices to bills/expenses
+  * Attach documents/pictures to expenses incurred
+  * Upload invoice to holding area, then assign to an expense, this has basic OCR to automatically find the supplier (if a contact record exists), along with the line item of each expense and amounts due
