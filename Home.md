@@ -39,3 +39,11 @@ This is a "vibe coded" app. I saw people with zero coding experience make decent
 * **Uploads**
   * Attach invoices (documents/pictures) to any expenses incurred for supporting evidence of the business expense
   * Upload invoice to holding area, then assign to an expense, this has basic OCR to automatically find the supplier (if a contact record exists), along with the line item of each expense and amounts due
+
+* **Miscellaneous**
+  * Multi-business capable (individual database per business)
+  * Multi-user capable with access levels (owner, bookkeeper, accountant)
+  * Can brand the business so ABN, contact details and logo appears on all quotes and invoices
+  * SSO via identity provider
+  * Easily backup / restore database and expense attachments
+  * Set up SMTP server to email customers quotes/invoices directly from app
